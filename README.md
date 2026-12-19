@@ -275,4 +275,4 @@ The project verification recorded **21 of 25 requirements fully met**, with four
 2. K. Roth et al., “Towards Total Recall in Industrial Anomaly Detection,” CVPR, 2022 (PatchCore).
 3. P. Bergmann et al., “The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection,” IJCV, 2021 (AUPRO).
 4. S. Akçay et al., “Anomalib: A Deep Learning Library for Anomaly Detection,” ICIP, 2022.
-5. S. Zagoruyko and N. Komodakis, “Wide Residual Networks,” BMVC, 2016.
+5. S. Zagoruyko and N. Komodakis, “Wide Residual Networks,” BMVC, 2016. 
