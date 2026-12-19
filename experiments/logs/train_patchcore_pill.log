@@ -1,0 +1,71 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 154, in <module>
+    main()
+    ~~~~^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 150, in main
+    run_patchcore_category(a.category, a.data_root, extra_seeds=tuple(a.extra_seeds))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 54, in run_patchcore_category
+    d = load_category(data_root, category)
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/data.py", line 149, in load_category
+    np.savez_compressed(
+    ~~~~~~~~~~~~~~~~~~~^
+        cache, train=train, val=val, test=test, test_masks=masks, test_labels=labels,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        test_types=np.array([it[3] for it in items]), test_paths=np.array([str(it[0]) for it in items]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 753, in savez_compressed
+    _savez(file, args, kwds, True, allow_pickle=allow_pickle)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 786, in _savez
+    format.write_array(fid, val,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+                       allow_pickle=allow_pickle,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       pickle_kwargs=pickle_kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/numpy/lib/_format_impl.py", line 777, in write_array
+    fp.write(chunk.tobytes('C'))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py", line 1342, in write
+    self._fileobj.write(data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+OSError: [Errno 28] No space left on device
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 154, in <module>
+    main()
+    ~~~~^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 150, in main
+    run_patchcore_category(a.category, a.data_root, extra_seeds=tuple(a.extra_seeds))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 54, in run_patchcore_category
+    d = load_category(data_root, category)
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/data.py", line 132, in load_category
+    d = {k: z[k] for k in z.files}
+            ~^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 245, in __getitem__
+    with self.zip.open(key) as bytes:
+         ~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py", line 1782, in open
+    raise BadZipFile(
+        f"Overlapped entries: {zinfo.orig_filename!r} "
+        f"(possible zip bomb)")
+zipfile.BadZipFile: Overlapped entries: 'train.npy' (possible zip bomb)
+[pill] features: train (214, 32, 32, 1024) val (53, 32, 32, 1024) test (167, 32, 32, 1024) in 12s | N patches = 219136
+[pill] greedy coreset 54784 picks in 108s
+[pill] ratio 0.01: bank   2191 | imgAUROC 0.9583 pixAUROC 0.9820 AUPRO 0.9515 | eval 5s
+[pill] ratio 0.05: bank  10956 | imgAUROC 0.9435 pixAUROC 0.9825 AUPRO 0.9525 | eval 8s
+[pill] ratio 0.10: bank  21913 | imgAUROC 0.9375 pixAUROC 0.9804 AUPRO 0.9491 | eval 11s
+[pill] ratio 0.25: bank  54784 | imgAUROC 0.9463 pixAUROC 0.9772 AUPRO 0.9436 | eval 25s
+[pill] fraction 0.10 (21 imgs): imgAUROC 0.9315 pixAUROC 0.9764 AUPRO 0.9438
+[pill] fraction 0.25 (54 imgs): imgAUROC 0.9427 pixAUROC 0.9788 AUPRO 0.9455
+[pill] fraction 0.50 (107 imgs): imgAUROC 0.9457 pixAUROC 0.9799 AUPRO 0.9473
+[pill] fraction 1.00 (214 imgs): imgAUROC 0.9375 pixAUROC 0.9804 AUPRO 0.9491
+[pill] seed 43: imgAUROC 0.9435 pixAUROC 0.9803 AUPRO 0.9499
+[pill] seed 44: imgAUROC 0.9482 pixAUROC 0.9802 AUPRO 0.9493

@@ -1,0 +1,24 @@
+datasets/
+weights/*.pth
+artifacts/models/
+artifacts/predictions/
+.venv/
+__pycache__/
+*.pyc
+artifacts/cache/
+artifacts/anomalib_*/
+artifacts/history/
+artifacts/kharabi.db
+*.pt.tmp
+.pytest_cache/
+
+# Large datasets
+mvtec_anomaly_detection/
+
+# Generated model artifacts
+artifacts/models/
+artifacts/cache/
+artifacts/predictions/
+
+# System files
+.DS_Store

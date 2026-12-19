@@ -1,0 +1,7 @@
+category,model,gt_regions,gt_regions_found,found_rate,boxes_on_defects,box_precision,normal_images,normals_flagged,boxes_per_normal_image
+bottle,PatchCore,68,65,0.9558823529411765,68,0.9264705882352942,20,0,0.0
+bottle,Autoencoder,68,1,0.014705882352941176,32,0.96875,20,2,0.1
+cable,PatchCore,146,96,0.6575342465753424,111,0.9369369369369369,58,3,0.05172413793103448
+cable,Autoencoder,146,0,0.0,2,0.5,58,4,0.06896551724137931
+tile,PatchCore,94,85,0.9042553191489362,89,0.9887640449438202,33,0,0.0
+tile,Autoencoder,94,1,0.010638297872340425,45,1.0,33,0,0.0

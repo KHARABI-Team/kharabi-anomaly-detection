@@ -1,0 +1,12 @@
+[grid] features: train (212, 32, 32, 1024) val (52, 32, 32, 1024) test (78, 32, 32, 1024) in 9s | N patches = 217088
+[grid] greedy coreset 54272 picks in 106s
+[grid] ratio 0.01: bank   2170 | imgAUROC 0.9858 pixAUROC 0.9800 AUPRO 0.9111 | eval 4s
+[grid] ratio 0.05: bank  10854 | imgAUROC 0.9858 pixAUROC 0.9788 AUPRO 0.9103 | eval 5s
+[grid] ratio 0.10: bank  21708 | imgAUROC 0.9858 pixAUROC 0.9804 AUPRO 0.9177 | eval 7s
+[grid] ratio 0.25: bank  54272 | imgAUROC 0.9850 pixAUROC 0.9809 AUPRO 0.9178 | eval 15s
+[grid] fraction 0.10 (21 imgs): imgAUROC 0.9048 pixAUROC 0.9426 AUPRO 0.7612
+[grid] fraction 0.25 (53 imgs): imgAUROC 0.9649 pixAUROC 0.9704 AUPRO 0.8790
+[grid] fraction 0.50 (106 imgs): imgAUROC 0.9758 pixAUROC 0.9720 AUPRO 0.8969
+[grid] fraction 1.00 (212 imgs): imgAUROC 0.9858 pixAUROC 0.9804 AUPRO 0.9177
+[grid] seed 43: imgAUROC 0.9875 pixAUROC 0.9805 AUPRO 0.9146
+[grid] seed 44: imgAUROC 0.9866 pixAUROC 0.9819 AUPRO 0.9209

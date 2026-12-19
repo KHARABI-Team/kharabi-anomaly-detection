@@ -1,0 +1,13 @@
+[capsule] features: train (176, 32, 32, 1024) val (43, 32, 32, 1024) test (132, 32, 32, 1024) in 10s | N patches = 180224
+[capsule] features: train (176, 32, 32, 1024) val (43, 32, 32, 1024) test (132, 32, 32, 1024) in 10s | N patches = 180224
+[capsule] greedy coreset 45056 picks in 75s
+[capsule] ratio 0.01: bank   1802 | imgAUROC 0.9928 pixAUROC 0.9898 AUPRO 0.9201 | eval 5s
+[capsule] ratio 0.05: bank   9011 | imgAUROC 0.9960 pixAUROC 0.9898 AUPRO 0.9240 | eval 5s
+[capsule] ratio 0.10: bank  18022 | imgAUROC 0.9924 pixAUROC 0.9897 AUPRO 0.9208 | eval 8s
+[capsule] ratio 0.25: bank  45056 | imgAUROC 0.9936 pixAUROC 0.9897 AUPRO 0.9222 | eval 17s
+[capsule] fraction 0.10 (18 imgs): imgAUROC 0.8480 pixAUROC 0.9860 AUPRO 0.9011
+[capsule] fraction 0.25 (44 imgs): imgAUROC 0.9083 pixAUROC 0.9880 AUPRO 0.9151
+[capsule] fraction 0.50 (88 imgs): imgAUROC 0.9797 pixAUROC 0.9897 AUPRO 0.9202
+[capsule] fraction 1.00 (176 imgs): imgAUROC 0.9924 pixAUROC 0.9897 AUPRO 0.9208
+[capsule] seed 43: imgAUROC 0.9876 pixAUROC 0.9898 AUPRO 0.9219
+[capsule] seed 44: imgAUROC 0.9888 pixAUROC 0.9896 AUPRO 0.9219

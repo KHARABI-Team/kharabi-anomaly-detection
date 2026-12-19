@@ -1,0 +1,7 @@
+measure,scope,images,value
+keyword agreement,all,218,0.6055045871559633
+keyword agreement,dev,110,0.6090909090909091
+keyword agreement,held-out,108,0.6018518518518519
+keyword agreement,region on the defect,217,0.6036866359447005
+keyword agreement,shuffled hints (baseline),218,0.36041284403669727
+darker/brighter matches the ground-truth mask,defects with |dL_gt| >= 8,142,0.8450704225352113

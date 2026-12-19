@@ -1,0 +1,59 @@
+[metal_nut] features: train (176, 32, 32, 1024) val (44, 32, 32, 1024) test (115, 32, 32, 1024) in 12s | N patches = 180224
+[metal_nut] greedy coreset 45056 picks in 83s
+[metal_nut] ratio 0.01: bank   1802 | imgAUROC 0.9995 pixAUROC 0.9853 AUPRO 0.9375 | eval 3s
+[metal_nut] ratio 0.05: bank   9011 | imgAUROC 0.9990 pixAUROC 0.9864 AUPRO 0.9403 | eval 5s
+[metal_nut] ratio 0.10: bank  18022 | imgAUROC 0.9980 pixAUROC 0.9860 AUPRO 0.9398 | eval 8s
+Traceback (most recent call last):
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/torch/serialization.py", line 1004, in save
+    _save(
+    ~~~~~^
+        obj,
+        ^^^^
+    ...<3 lines>...
+        _disable_byteorder_record,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/torch/serialization.py", line 1313, in _save
+    zip_file.write_record(name, storage, num_bytes)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ios_base::clear: unspecified iostream_category error
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 154, in <module>
+    main()
+    ~~~~^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 150, in main
+    run_patchcore_category(a.category, a.data_root, extra_seeds=tuple(a.extra_seeds))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/src/train_patchcore.py", line 99, in run_patchcore_category
+    torch.save(dict(bank=bank.bank, threshold=m["threshold"], category=category, coreset_ratio=r,
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    seed=seed, val_scores=val_scores.tolist(), n_train_images=n_img,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+                    sources=[f"mvtec:{p}" for p in d["manifest"]["train"]]),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               save_dir / "models" / f"pc_{category}.pt")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/torch/serialization.py", line 1003, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/akshatagrawal/Downloads/KHARABI 4/.venv/lib/python3.14/site-packages/torch/serialization.py", line 835, in __exit__
+    self.file_like.write_end_of_file()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: [enforce fail at inline_container.cc:671] . unexpected pos 8704 vs 8598
+[metal_nut] features: train (176, 32, 32, 1024) val (44, 32, 32, 1024) test (115, 32, 32, 1024) in 9s | N patches = 180224
+[metal_nut] greedy coreset 45056 picks in 74s
+[metal_nut] ratio 0.10: bank  18022 | imgAUROC 0.9980 pixAUROC 0.9860 AUPRO 0.9398 | eval 7s
+[metal_nut] ratio 0.25: bank  45056 | imgAUROC 0.9976 pixAUROC 0.9855 AUPRO 0.9384 | eval 15s
+[metal_nut] fraction 0.10 (18 imgs): imgAUROC 0.9902 pixAUROC 0.9816 AUPRO 0.9270
+[metal_nut] fraction 0.25 (44 imgs): imgAUROC 0.9917 pixAUROC 0.9844 AUPRO 0.9342
+[metal_nut] fraction 0.50 (88 imgs): imgAUROC 0.9985 pixAUROC 0.9856 AUPRO 0.9383
+[metal_nut] fraction 1.00 (176 imgs): imgAUROC 0.9980 pixAUROC 0.9860 AUPRO 0.9398
+[metal_nut] seed 43: imgAUROC 0.9971 pixAUROC 0.9861 AUPRO 0.9387
+[metal_nut] seed 44: imgAUROC 0.9985 pixAUROC 0.9858 AUPRO 0.9393
