@@ -1,4 +1,4 @@
-# KHARABI – industrial visual anomaly detection and inspection system
+# KHARABI – industrial visual anomaly detection and inspection system 
 
 KHARABI learns what a good product looks like from **defect-free images only** and flags anything that differs.
 It compares a convolutional **autoencoder** baseline with **PatchCore** (frozen WideResNet-50-2 patch features +
